@@ -1,0 +1,19 @@
+
+body {
+    background-color: rgb(240, 221, 224);
+}
+
+h1{
+    color: rgb(15, 87, 87);
+    font-family: arial ;
+}
+
+h2{
+    color: grey;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+a {
+    font-family: arial;
+    color: rgb(69, 196, 196);
+}
