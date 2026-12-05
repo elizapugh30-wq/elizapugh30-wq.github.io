@@ -25,6 +25,10 @@ a {
     border-style: double;
 }
 
+.gameMenu{
+    background-color: blue;
+}
+
 .navbar a{
     background-color: rgb(127, 127, 205);
     padding: 5px;
@@ -45,6 +49,7 @@ a {
     row-gap: 20px;
     margin: 20px;
     flex-wrap: wrap;
+    flex-direction: column;
 }
 
 .images .imageitem{
